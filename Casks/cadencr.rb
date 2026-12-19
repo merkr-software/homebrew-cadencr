@@ -1,9 +1,9 @@
 cask "cadencr" do
   arch arm: "-arm64", intel: "-x64"
 
-  version "0.17.1"
-  sha256 arm:   "29e00a0cfcb2c484c240333cafb1b5d3b2ed2db2f0a884627a0483b6b0e5ee89",
-         intel: "605f6e4fa44ad8599c922633e9aa3c66919f643f35b4e15818e677c518e5322e"
+  version "0.17.2"
+  sha256 arm:   "0b038aca70eaa41c77275bb25121360cd565e6adf101cb2c9fd9cdda27c0dfa6",
+         intel: "7b3c113cc8cfb6fc966c76e35ea9f18d9b54a583759e03c4d5435f531b62440f"
 
   url "https://github.com/merkr-software/cadencr/releases/download/v#{version}/Cadencr-#{version}#{arch}.dmg",
       verified: "github.com/merkr-software/cadencr/"
